@@ -3,7 +3,7 @@ title: Smilance
 category: Web app · Healthcare
 excerpt: A lean, offline-first logbook that lets consultant dentists/doctors
   record procedures in a few taps and track what each clinic owes them.
-external_url: smilance.ndnag.com
+external_url: https://smilance.ndnag.com/
 link_label: Explore Smilance
 order: 10
 card_image: /assets/images/uploads/smilance-card.svg
