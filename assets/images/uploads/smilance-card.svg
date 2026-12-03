@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" role="img" aria-label="Smilance: a phone showing a dental procedure log with earnings by clinic">
+  <rect width="400" height="280" fill="#E6F4F3"/>
+  <!-- soft backdrop circles -->
+  <circle cx="320" cy="70" r="70" fill="#CFE9E7"/>
+  <circle cx="70" cy="230" r="55" fill="#CFE9E7"/>
+
+  <!-- phone -->
+  <rect x="135" y="28" width="130" height="232" rx="18" fill="#FFFFFF" stroke="#0D7377" stroke-width="3"/>
+  <rect x="180" y="38" width="40" height="5" rx="2.5" fill="#0D7377" opacity=".25"/>
+
+  <!-- header: today's earnings -->
+  <rect x="148" y="54" width="104" height="44" rx="10" fill="#0D7377"/>
+  <rect x="157" y="63" width="38" height="5" rx="2.5" fill="#FFFFFF" opacity=".6"/>
+  <text x="157" y="88" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">₹ 18,400</text>
+
+  <!-- log rows -->
+  <g font-family="Inter, Arial, sans-serif">
+    <g transform="translate(148 108)">
+      <rect width="104" height="30" rx="8" fill="#F2F8F8"/>
+      <path d="M11 8c-3 0-4.5 2-4.5 5 0 4 2 9 3.5 9s1.5-4 3-4 1.5 4 3 4 3.5-5 3.5-9c0-3-1.5-5-4.5-5-1 0-1.5.6-2 .6S12 8 11 8z" fill="#0D7377"/>
+      <rect x="28" y="9" width="40" height="5" rx="2.5" fill="#0D7377" opacity=".7"/>
+      <rect x="28" y="18" width="26" height="4" rx="2" fill="#0D7377" opacity=".3"/>
+      <circle cx="92" cy="15" r="7" fill="#F4A259"/>
+      <path d="M88.5 15l2.5 2.5 4-4.5" stroke="#FFFFFF" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(148 144)">
+      <rect width="104" height="30" rx="8" fill="#F2F8F8"/>
+      <path d="M11 8c-3 0-4.5 2-4.5 5 0 4 2 9 3.5 9s1.5-4 3-4 1.5 4 3 4 3.5-5 3.5-9c0-3-1.5-5-4.5-5-1 0-1.5.6-2 .6S12 8 11 8z" fill="#0D7377"/>
+      <rect x="28" y="9" width="48" height="5" rx="2.5" fill="#0D7377" opacity=".7"/>
+      <rect x="28" y="18" width="20" height="4" rx="2" fill="#0D7377" opacity=".3"/>
+      <circle cx="92" cy="15" r="7" fill="#F4A259"/>
+      <path d="M88.5 15l2.5 2.5 4-4.5" stroke="#FFFFFF" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(148 180)">
+      <rect width="104" height="30" rx="8" fill="#F2F8F8"/>
+      <path d="M11 8c-3 0-4.5 2-4.5 5 0 4 2 9 3.5 9s1.5-4 3-4 1.5 4 3 4 3.5-5 3.5-9c0-3-1.5-5-4.5-5-1 0-1.5.6-2 .6S12 8 11 8z" fill="#0D7377"/>
+      <rect x="28" y="9" width="34" height="5" rx="2.5" fill="#0D7377" opacity=".7"/>
+      <rect x="28" y="18" width="30" height="4" rx="2" fill="#0D7377" opacity=".3"/>
+      <circle cx="92" cy="15" r="6" fill="none" stroke="#0D7377" stroke-width="1.8" opacity=".4"/>
+    </g>
+  </g>
+
+  <!-- add button -->
+  <circle cx="200" cy="234" r="14" fill="#0D7377"/>
+  <path d="M200 227v14M193 234h14" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
+
+  <!-- floating chip: clinic dues bar chart -->
+  <g transform="translate(278 120)">
+    <rect width="86" height="70" rx="12" fill="#FFFFFF" stroke="#0D7377" stroke-width="2"/>
+    <rect x="12" y="12" width="36" height="5" rx="2.5" fill="#0D7377" opacity=".5"/>
+    <rect x="14" y="40" width="12" height="20" rx="3" fill="#0D7377"/>
+    <rect x="31" y="30" width="12" height="30" rx="3" fill="#0D7377" opacity=".55"/>
+    <rect x="48" y="46" width="12" height="14" rx="3" fill="#F4A259"/>
+    <rect x="65" y="36" width="12" height="24" rx="3" fill="#0D7377" opacity=".3"/>
+  </g>
+
+  <!-- floating chip: offline / backed up -->
+  <g transform="translate(40 70)">
+    <rect width="80" height="44" rx="12" fill="#FFFFFF" stroke="#0D7377" stroke-width="2"/>
+    <path d="M18 30h20a7 7 0 0 0 0-14 10 10 0 0 0-19-1 7.5 7.5 0 0 0-1 15z" fill="#0D7377" opacity=".15" stroke="#0D7377" stroke-width="1.8"/>
+    <path d="M23 23l3.5 3.5 6-6.5" stroke="#0D7377" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="50" y="16" width="20" height="4.5" rx="2.2" fill="#0D7377" opacity=".6"/>
+    <rect x="50" y="25" width="14" height="4" rx="2" fill="#0D7377" opacity=".3"/>
+  </g>
+</svg>
