@@ -5,7 +5,7 @@ excerpt: A lean, offline-first logbook that lets consultant dentists/doctors
   record procedures in a few taps and track what each clinic owes them.
 external_url: https://smilance.ndnag.com/
 link_label: Explore Smilance
-order: 10
+order: 1
 card_image: /assets/images/uploads/smilance-card.svg
 card_background: "#E6F4F3"
 card_accent: "#0D7377"
